@@ -1,21 +1,22 @@
 #### Listado de historias de usuario
 | Identificador          | Nombre       | Descripción     | Responsable | 
 |------------------------|--------------|-----------------|-------------|
-| [HU001](HU001) | Listar Carreras del administrador | Listar las carreras que tiene el administrador | MiguelDuba | 
-| [HU002](HU002) | Crear Carrera | Para crear una carrera minino se debe tener un nombre, los competidores con su probabilidad de ganar, la suma de las probabilidades es debe dar 1. | MiguelDuba | 
-| [HU003](HU003) | Editar Carrera | En esta opción se debe poder cambiar la información de la apuesta   | MiguelDuba |
-| [HU004](HU004) | Terminar Carrera | Con esta opción se debe cerrar la carrera para que no permita más apuestas  | MiguelDuba |
-| [HU005](HU005) | Borrar Carrera | Permitir eliminar cualquier carrera siempre y cuando no tenga apuestas asociadas  | MiguelDuba |
-| [HU006](HU006) | Seleccionar Carrera | Al seleccionar una carrera se debe poder ver la información completa de la carrera, apuestas, valores de la apuestas, nombre de apostador y competidor al que se hizo dicha apuesta. | MiguelDuba |
-| [HU007](HU007) | Registrar Ganador | Colocar el nombre del ganador de la carrera  | MiguelDuba |
-| [HU008](HU008) | Generar reporte | Generar un reporte debe mostrar el valor de los pagos a los apostadores y el valor de las ganancias para la casa | MiguelDuba |
-| [HU009](HU009) | Ver apostadores | El administrador debe poder ver la lista de los apostadores del sistema  | MiguelDuba |
-| [HU010](HU010) | Crear apostadores | El administrador debe poder agregar nuevos apostadores al sistema con al menos el nombre del apostador  | MiguelDuba |
-| [HU011](HU011) | Editar apostadores | El administrador debe poder cambiar la información relacionada al apostador  | MiguelDuba |
-| [HU012](HU012) | Borrar apostador | El administrador debe poder borrar apostadores siempre y cuando no tengan apuestas asociadas | MiguelDuba |
-| [HU013](HU013) | Crear apuesta | Crear un apuesta con el valor, el competidor y el apostador | MiguelDuba |
-| [HU014](HU014) | Editar apuesta | Permitir cambiar la información relacionada con la apuesta  | MiguelDuba |
-| [HU015](HU015) | Borrar apuesta | Permitir eliminar una apuesta de una carrera  | MiguelDuba |
+| [HU001](HU001) | Listar Carreras del administrador | Como usuario deseo poder ver la lista de mis carreras para saber poder administrarlas después. | MiguelDuba | 
+| [HU002](HU002) | Crear Carrera | Como usuario deseo poder crear una carrera con un nombre, competidores y sus probabilidades de ganar para poder registrar una nueva carrera. | MiguelDuba | 
+| [HU003](HU003) | Editar Carrera | Como usuario deseo poder cambiar la información de un apuesta, para actualizar su nombre, apuestas estadísticas o ganador   | MiguelDuba |
+| [HU004](HU004) | Terminar Carrera | Como usuario deseo poder cerrar una carrera para que nadie pueda hacer más apuestas.  | MiguelDuba |
+| [HU005](HU005) | Borrar Carrera | Como usuario deseo poder eliminar una carrera para que ya no está disponible para los apostadores | MiguelDuba |
+| [HU006](HU006) | Seleccionar Carrera | Como usuario deseo poder seleccionar una carrera para poder ver toda la información asociada a la carrera. | MiguelDuba |
+| [HU007](HU007) | Registrar Ganador | Como usuario deseo poder registrar el ganador de una carrera para terminar esta carrera.  | MiguelDuba |
+| [HU008](HU008) | Generar reporte | Como usuario deseo poder generar un reporte para saber el pago a los apostadores y las ganancias de la carrera. | MiguelDuba |
+| [HU009](HU009) | Ver apostadores | Como usuario deseo poder ver la lista de los apostadores para poder administrar los apostadores | MiguelDuba |
+| [HU010](HU010) | Crear apostadores | Como usuario deseo poder agregar apostadores al sistema para que se puedan apostar en las carreras | MiguelDuba |
+| [HU011](HU011) | Editar apostadores | Como usuario deseo poder cambiar la información de un apostador para actualizar el nombre del apostador | MiguelDuba |
+| [HU012](HU012) | Borrar apostador | Como usuario deseo poder eliminar un apostador para que no este no se pueda registrar apuestas | MiguelDuba |
+| [HU013](HU013) | Crear apuesta | Como usuario deseo poder registrar una apuesta en una carrera para que la apuesta sea tomada en cuenta | MiguelDuba |
+| [HU014](HU014) | Editar apuesta | Como usuario deseo poder cambiar la información de una apuesta para actualizar el valor o el competidor | MiguelDuba |
+| [HU015](HU015) | Borrar apuesta | Como usuario deseo poder eliminar una apuesta para que no sea tomada en cuenta en la carrera  | MiguelDuba |
+
 
 ### Revisión
 | Criterio      | Comentario       | Realizado por |
